@@ -7,7 +7,7 @@ driver L298N. Dua limit switch di ujung atas dan ujung bawah mematikan
 motor sendiri begitu meja mentok, buzzer berbunyi sekali sebagai tanda,
 dan LCD menampilkan status plus perkiraan posisi meja dalam persen.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://www.youtube.com/shorts/vN6PccPvn9A
 
 ## Angka yang dipakai alat ini
 
